@@ -1,0 +1,6 @@
+Day 1 - Phase 1 started
+Learning Linux navigation and file creation
+Commands Learned: cd, pwd, ls, mkdir, echo, cat, mv
+Day 1 complete - navigation, files, paths, redirection
+Day 3 - Learning nano, find and grep
+

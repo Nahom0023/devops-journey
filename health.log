@@ -1,0 +1,27 @@
+=== Health Check: Tue Mar 17 13:10:47 CET 2026 ===
+--Disk Usage --
+Filesystem      Size  Used Avail Use% Mounted on
+none            3.9G     0  3.9G   0% /usr/lib/modules/6.6.87.2-microsoft-standard-WSL2
+none            3.9G  4.0K  3.9G   1% /mnt/wsl
+drivers         477G  359G  119G  76% /usr/lib/wsl/drivers
+/dev/sdd       1007G  1.6G  955G   1% /
+none            3.9G  104K  3.9G   1% /mnt/wslg
+none            3.9G     0  3.9G   0% /usr/lib/wsl/lib
+rootfs          3.8G  2.7M  3.8G   1% /init
+none            3.9G  556K  3.9G   1% /run
+none            3.9G     0  3.9G   0% /run/lock
+none            3.9G     0  3.9G   0% /run/shm
+none            3.9G   76K  3.9G   1% /mnt/wslg/versions.txt
+none            3.9G   76K  3.9G   1% /mnt/wslg/doc
+C:\             477G  359G  119G  76% /mnt/c
+tmpfs           779M   20K  779M   1% /run/user/1000
+--- Memory Usage ---
+               total        used        free      shared  buff/cache   available
+Mem:           7.6Gi       558Mi       6.8Gi       3.6Mi       381Mi       7.1Gi
+Swap:          2.0Gi          0B       2.0Gi
+--- Bash Process Check ---
+nahom        552  0.0  0.0   6056  5120 pts/1    S+   Mar16   0:00 -bash
+nahom       3717  0.0  0.0   7528  5920 pts/0    Ss   09:42   0:00 -bash
+nahom       4073  0.0  0.0   4752  3200 pts/0    S+   13:10   0:00 /bin/bash ./variables.sh
+nahom       4078  0.0  0.0   4088  1760 pts/0    S+   13:10   0:00 grep bash
+======================

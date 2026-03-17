@@ -1,0 +1,14 @@
+=== System Info===
+Tue Mar 17 09:51:24 CET 2026
+nahom
+nahom        552  0.0  0.0   6056  5120 pts/1    S+   Mar16   0:00 -bash
+nahom       2988  0.0  0.0   6072  5120 pts/2    Ss+  07:25   0:00 -bash
+nahom       3717  0.0  0.0   7528  5920 pts/0    Ss   09:40   0:00 -bash
+nahom       3763  0.0  0.0   4752  3200 pts/0    S+   09:51   0:00 /bin/bash ./sysinfo.sh
+nahom       3767  0.0  0.0   4088  1760 pts/0    S+   09:51   0:00 grep bash
+/home/nahom/devops/phase1/hellp.sh:echo "Hello Devops" 
+/home/nahom/devops/sysinfo.sh:echo "=== System Info==="
+/home/nahom/devops/sysinfo.sh:grep -r "echo" ~/devops --include="*.sh"
+/home/nahom/devops/phase1/hellp.sh
+/home/nahom/devops/phase1/process_check.sh
+/home/nahom/devops/sysinfo.sh
